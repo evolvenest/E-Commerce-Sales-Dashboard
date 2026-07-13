@@ -48,6 +48,6 @@ The dashboard uses three datasets:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Dnyaneshwari Yewale**
 
 Built as part of my Data Analytics Portfolio.
